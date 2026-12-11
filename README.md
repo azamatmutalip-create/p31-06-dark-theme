@@ -13,7 +13,6 @@
 Тема нашего приложения (из задания 3): `впишите сюда`
 
 Ссылка на файл Figma команды (тот же файл, доступ «Anyone with the link → can view»):
-https://www.figma.com/design/MesjluVtg942yAOkNj1DcS/02-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0
 ```
 вставьте ссылку сюда
 ```
